@@ -12,7 +12,7 @@ timezone: Asia/Shanghai
 
 # URL
 url: https://wszhp-zky.github.io
-permalink: :year/:month/:day/:title/
+permalink: :year/:month/:day/:slug/
 permalink_defaults:
 pretty_urls:
   trailing_index: true

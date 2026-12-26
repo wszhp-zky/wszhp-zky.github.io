@@ -152,3 +152,54 @@
     .home-author-card .home-author-inner { flex-direction: column; text-align: center; }
     .home-author-meta { text-align: center; }
 }
+
+/* Static homepage hero banner: blog name, subtitle, background image */
+.home-hero.bg-cover {
+    height: 290px !important;
+    min-height: 290px;
+    margin-top: -64px;
+    background-image: url('/medias/banner/6.jpg') !important;
+    background-size: cover;
+    background-position: center center;
+    display: flex;
+    align-items: center;
+    padding-top: 56px;
+    box-sizing: border-box;
+}
+.home-hero.bg-cover:before,
+.home-hero.bg-cover:after {
+    content: none;
+}
+.home-hero-inner {
+    position: relative;
+    z-index: 3;
+    text-align: center;
+    color: #fff;
+}
+.home-hero-title {
+    font-size: 2.4rem !important;
+    font-weight: 700 !important;
+    line-height: 1.2 !important;
+    margin: 0 0 8px 0 !important;
+    color: #fff !important;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.35);
+}
+.home-hero-subtitle {
+    font-size: 1.35rem;
+    font-weight: 400;
+    margin-bottom: 8px;
+    text-shadow: 0 1px 8px rgba(0,0,0,0.35);
+}
+.home-hero-desc {
+    font-size: 0.9rem;
+    color: #f1f5f9;
+    margin-bottom: 14px;
+    text-shadow: 0 1px 6px rgba(0,0,0,0.4);
+}
+.home-hero-btns .btn {
+    margin: 0 6px;
+    font-size: 0.85rem;
+    height: 34px;
+    line-height: 34px;
+    padding: 0 16px;
+}

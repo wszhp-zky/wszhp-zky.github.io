@@ -130,6 +130,8 @@
     padding: 2px 1px !important;
     text-align: center;
     white-space: nowrap;
+    min-width: 0 !important;
+    max-width: none !important;
     overflow: hidden;
     text-overflow: clip;
 }

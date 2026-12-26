@@ -126,6 +126,7 @@ Pandas 脚本最大的价值，不是“代码很酷”，而是**把人从重�
 
 <div class="sample-table-wrap">
 <table class="sample-table">
+<colgroup><col style="width:3%"><col style="width:7%"><col style="width:10%"><col style="width:7%"><col style="width:6%"><col style="width:6%"><col style="width:6%"><col style="width:8%"><col style="width:8%"><col style="width:13%"><col style="width:12%"><col style="width:7%"><col style="width:7%"></colgroup>
 <thead><tr>
 <th>#</th>
 <th>类别</th>
@@ -847,6 +848,7 @@ Pandas 脚本最大的价值，不是“代码很酷”，而是**把人从重�
 
 <div class="sample-table-wrap">
 <table class="sample-table">
+<colgroup><col style="width:4%"><col style="width:9%"><col style="width:12%"><col style="width:9%"><col style="width:8%"><col style="width:8%"><col style="width:8%"><col style="width:10%"><col style="width:16%"><col style="width:16%"></colgroup>
 <thead><tr>
 <th>#</th>
 <th>类别</th>

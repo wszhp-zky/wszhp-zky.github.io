@@ -121,13 +121,13 @@
     border-collapse: collapse;
     table-layout: fixed;
     margin: 0 !important;
-    font-size: 10px !important;
-    line-height: 1.25 !important;
+    font-size: 12px !important;
+    line-height: 1.3 !important;
 }
 #artDetail table.sample-table th,
 #artDetail table.sample-table td {
     border: 1px solid #e8ecf1;
-    padding: 2px 1px !important;
+    padding: 3px 2px !important;
     text-align: center;
     white-space: nowrap;
     min-width: 0 !important;
@@ -139,7 +139,7 @@
     background-color: #eef4fb;
     font-weight: 600;
     color: #333;
-    font-size: 9.5px !important;
+    font-size: 11px !important;
 }
 #artDetail table.sample-table tr:nth-child(even) td {
     background-color: #fafcfe;

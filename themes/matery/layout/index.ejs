@@ -6,6 +6,24 @@
 <%- partial('_partial/bg-video') %>
 <main class="content">
 
+    <% if (is_home() && page.current === 1) { %>
+    <div class="container home-author-wrap">
+        <div class="card home-author-card">
+            <div class="home-author-inner">
+                <img src="<%- url_for('/medias/avatar.jpg') %>" alt="作者头像" class="home-author-avatar">
+                <div class="home-author-info">
+                    <div class="home-author-name"><%= config.author %> <span class="home-author-role">个人博主</span></div>
+                    <div class="home-author-bio">大学生 · 光影与数据记录者。热爱电影与劳动纪实，在博客中分享观影感悟、青年创业励志思考与上海餐饮数据清洗实践。</div>
+                </div>
+                <div class="home-author-meta">
+                    <div><i class="fas fa-file-alt"></i> 文章：<%= site.posts.length %> 篇</div>
+                    <div><i class="fas fa-map-marker-alt"></i> 上海</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <% } %>
+
     <% if (page.current === 1
             && ((theme.dream.enable || theme.music.enable)
                     || theme.video.enable || theme.recommend.enable)) { %>
